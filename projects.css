@@ -1,0 +1,233 @@
+* {
+  padding: 0%;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: black;
+  color: white;
+  text-decoration-line: none;
+  padding: 25px;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav_links ul {
+  display: flex;
+  gap: 20px;
+  list-style-type: none;
+}
+.nav_links ul li a {
+  color: white;
+  text-decoration: none;
+  padding-bottom: 5px;
+}
+.nav_links ul li a:hover{
+    border-bottom: 3px solid maroon;
+}
+.nav_logo h2 {
+  background-color: burlywood;
+  padding: 4px;
+  border-radius: 5px;
+}
+.nav_logo h2 span {
+  background-color: darkolivegreen;
+  padding: 5px;
+}
+.nav_button button {
+  background-color: burlywood;
+  font-size: large;
+  padding: 5px;
+  border: 0;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.nav_button button:hover {
+  transform: scaleX(1.1);
+  background-color: darkolivegreen;
+  color: white;
+  transition: all 0.5s ease-in-out;
+}
+
+/* hero section */
+
+.hero_section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80vh;
+}
+.hero_content h1 span {
+  color: darkolivegreen;
+}
+.about_section h1 {
+  text-align: center;
+  padding: 40px;
+  color: darkolivegreen;
+}
+.about_container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  padding: 25px;
+}
+.about_content h2 {
+  margin-bottom: 10px;
+  font-size: 32px;
+}
+.about_content p {
+  font-size: 18px;
+  margin-bottom: 18px;
+}
+.about_para {
+  margin-bottom: 10px;
+  padding: 10px;
+}
+.services_section {
+  padding: 30px;
+}
+.services_section h1 {
+  text-align: center;
+  color: darkolivegreen;
+  font-size: 35px;
+  font-weight: bold;
+  margin-bottom: 17px;
+}
+.services_container {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 30px;
+}
+.services_card {
+  font-weight: 30px;
+  border: 1px solid grey;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px grey;
+  background-color: #20252b;
+  cursor: pointer;
+}
+.services_card h3 {
+  font-size: 22px;
+  line-height: 1.4;
+  text-align: center;
+  font-weight: bold;
+  color: burlywood;
+}
+
+.services_card p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+.services_card:hover {
+  transform: scale(1.05);
+  transition: all 0.5s ease-in-out;
+}
+.projects {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 20px;
+}
+.project_heading {
+  text-align: center;
+  margin: 20px;
+}
+.project_heading h5 {
+  color: burlywood;
+  margin-bottom: 25px;
+}
+.individual_project img {
+  width: 100%;
+  height: 250px;
+  border-radius: 7px;
+}
+.individual_project button {
+  color: white;
+  background-color: #20252b;
+  cursor: pointer;
+  padding: 7px;
+}
+
+.individual_project {
+  border: 5px double darkolivegreen;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  margin: 5px;
+}
+.individual_project p {
+  margin-bottom: 7px;
+}
+.contact_section {
+  margin: 30px;
+  padding: 20px;
+}
+.form_section {
+  padding: 20px;
+  width: 500px;
+  margin: auto;
+  color: white;
+}
+.contact_section h4 {
+  color: white;
+  background-color: darkolivegreen;
+  margin: auto;
+  padding: 8px;
+  width: 110px;
+  border-radius: 6px;
+  font-size: 18px;
+}
+.contact_section h2 {
+  margin: 20px;
+  text-align: center;
+  font-size: 32px;
+  color: burlywood;
+}
+.contact_button {
+  color: white;
+  background-color: darkolivegreen;
+  padding: 5px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+.name_input {
+  width: 100%;
+  padding: 2px;
+  border-radius: 3px;
+  border: none;
+  background-color: rgb(231, 212, 188);
+  color: white;
+  margin: 2px;
+}
+footer {
+  background-color: darkolivegreen;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+
+.social_icons{
+  display: flex;
+  gap: 20px;
+
+}
+
+.social_icons a {
+  width: 40px;
+  height: 40px;
+  border: 2px solid white;
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  gap: 20px;
+  flex-direction: row;
+}
